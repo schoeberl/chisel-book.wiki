@@ -2,7 +2,7 @@ Welcome to the chisel-book wiki!
 
 It also contains a current snapshot of the book [Digital Design with Chisel](chisel-book.pdf) for easy download.
 
-Here are copies of the slides for the Chisel tutorial (FPL 2018 version):
+Here are copies of the slides for the Chisel tutorial (FPL 2019 version):
 
  * [Program](program.pdf)
  * [Intro](intro.pdf)
